@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1E40AF;
+  --color-primary-dark: #1E3A8A;
+  --color-primary-light: #3B82F6;
+  --color-secondary: #7C3AED;
+  --color-secondary-dark: #6D28D9;
+  --color-secondary-light: #8B5CF6;
+  --color-accent: #F59E0B;
+  --color-accent-dark: #D97706;
+  --color-surface: #FFFFFF;
+  --color-surface-soft: #F5F7FF;
+  --color-surface-tint: #EEF2FF;
+  --color-ink: #172554;
+  --color-ink-muted: #475569;
+  --color-ink-subtle: #64748B;
+
+  --font-heading: "Poppins", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: var(--color-surface);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+.bg-grid-pattern {
+  background-image: radial-gradient(rgba(30, 64, 175, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.hero-gradient {
+  background: radial-gradient(circle at 12% 18%, rgba(124, 58, 237, 0.08) 0%, transparent 42%),
+              radial-gradient(circle at 88% 12%, rgba(245, 158, 11, 0.1) 0%, transparent 36%),
+              linear-gradient(180deg, #F5F7FF 0%, #FFFFFF 100%);
+}
+
+.shadow-card {
+  box-shadow: 0 4px 20px -2px rgba(23, 37, 84, 0.06), 0 1px 3px rgba(23, 37, 84, 0.04);
+}
+
+.shadow-card-hover {
+  box-shadow: 0 16px 36px -8px rgba(30, 64, 175, 0.12), 0 4px 12px -2px rgba(23, 37, 84, 0.05);
+}
+
+.shadow-cta {
+  box-shadow: 0 10px 24px -6px rgba(30, 64, 175, 0.35);
+}
+
+.shadow-accent {
+  box-shadow: 0 10px 24px -6px rgba(245, 158, 11, 0.4);
+}
+
+/* Focus ring accessibility */
+:focus-visible {
+  outline: 2px solid #1E40AF;
+  outline-offset: 2px;
+}
